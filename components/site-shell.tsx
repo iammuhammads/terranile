@@ -18,7 +18,7 @@ export function SiteShell({route,children,className=''}:{route:string;children:R
     <footer className="footer">
       <div className="footer-top"><div><a className="brand footer-name" href="/" aria-label="Terranile home">terranile</a><p className="footer-tagline">Build infrastructure.<br/>Build intelligence.<br/>Build what lasts.</p></div>
         <div className="footer-links">
-          <div><span className="mono">Our work</span><a href="/avan/">AVAN</a><a href="/companies/avanbnb/">AvanBnB</a><a href="/research/helios/">Project Helios</a><a href="/projects/opex-intelli/">OPEX Intelli</a></div>
+          <div><span className="mono">Our work</span><a href="/avan/">AVAN</a><a href="/companies/avanbnb/">AvanBnB</a><a href="/optical/">Optical Systems</a><a href="/research/helios/">Project Helios</a><a href="/projects/opex-intelli/">OPEX Intelli</a></div>
           <div><span className="mono">Terranile</span><a href="/company/">Company</a><a href="/nigerian-roots/">Our Nigerian roots</a><a href="/research/">Research</a><a href="/news/">Newsroom</a><a href="/perspectives/">Perspectives</a><a href="/announcements/">Announcements</a><a href="/projects/real-assets/">Real estate partnerships</a></div>
           <div><span className="mono">Connect</span><a href="/build/">Build with Terranile</a><a href="/account/">Client account</a><a href="/contact/">Contact</a><a href="/careers/">Careers</a><a href="/legal/">Legal</a><a href="/legal/#privacy">Privacy</a></div>
         </div>
