@@ -8,4 +8,4 @@ export function routeFromSegments(segments:string[]=[]){
   return segments.length?'/'+segments.join('/')+'/':'/';
 }
 
-export const nativePublicRoutes=['/build/'];
+export const nativePublicRoutes=['/build/','/optical/'];
